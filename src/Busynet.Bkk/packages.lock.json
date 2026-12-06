@@ -20,11 +20,11 @@
       },
       "Refit": {
         "type": "Direct",
-        "requested": "[16.4.0, )",
-        "resolved": "16.4.0",
-        "contentHash": "6GWfcHeVBioiNQHodPXOUw+2ahEY1GqtTqzLbu7yU4l2q5AkblYCMlpO/ypSJX6fkMlBDZ8qf0UYc7fsMeCgWg==",
+        "requested": "[17.1.0, )",
+        "resolved": "17.1.0",
+        "contentHash": "npmimKVUdrAJrcz2JWFAFmdRSs1svPcBUYmlSL83jxyTuMEoHhoHE+AUJyHw0JB48wl8KjTEifbYCIqvAhS5Zg==",
         "dependencies": {
-          "ReactiveUI.Primitives": "9.0.0"
+          "ReactiveUI.Primitives": "10.4.0"
         }
       },
       "Microsoft.Extensions.Configuration": {
@@ -67,24 +67,24 @@
       },
       "ReactiveUI.Disposables": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "gt5vQ9e7yP/qsv1DbTR9AdwViJwqoHseTwyI/7muKetJMDg60QUv7RZShMj3RIjF48LNiHKABtxPq+Or+42bbA=="
+        "resolved": "10.4.0",
+        "contentHash": "EeLQiK8v95MV89NZiO7CTGgA5r1XWAd78tT/hSOrwMgAxWL51fAshCmX3QoOH102t3qTiVyMq2hN5fd9xtLb5g=="
       },
       "ReactiveUI.Primitives": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "WmfXpHHBun50DJwTHVDLcFyQIHN/WtaoYJ34GrByFW/CsWgOH0UyjC8h9nul551oRkIvbqBGy3xZiijNdchGRw==",
+        "resolved": "10.4.0",
+        "contentHash": "UEwBF/V4nkL2i7+EOtm6o0+YBDLAme4IfUQiXLkIr2tBYfiSWoZvakZnuMS7WPLRchdSFfSz8V3Zmta2AeqJdw==",
         "dependencies": {
-          "ReactiveUI.Disposables": "9.0.0",
-          "ReactiveUI.Primitives.Core": "9.0.0"
+          "ReactiveUI.Disposables": "10.4.0",
+          "ReactiveUI.Primitives.Core": "10.4.0"
         }
       },
       "ReactiveUI.Primitives.Core": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "alULlmIxJycMKxfZeadn5tjjRAP+9+qDX9ryOT9Tg5lQzn0SKQAnmhqMa+9l68ogexrEuK/fUc543KR+kGJCJg==",
+        "resolved": "10.4.0",
+        "contentHash": "dBz6UtJjCbBPk8oZ1YJLWR+CW2IFtMgAuPrkO0Es2qxbMr0giKb0xmuxXGDRzqNi8AUz03BpqKnNmdm/DBpDKA==",
         "dependencies": {
-          "ReactiveUI.Disposables": "9.0.0"
+          "ReactiveUI.Disposables": "10.4.0"
         }
       },
       "busynet.core": {
