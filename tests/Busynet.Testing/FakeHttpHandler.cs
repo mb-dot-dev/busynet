@@ -22,6 +22,8 @@ public sealed class FakeHttpHandler : HttpMessageHandler
     private readonly Dictionary<(string Method, string Path), int> _served = [];
     private readonly List<RecordedRequest> _calls = [];
 
+    // Tests read a snapshot copied under the lock, so requests on other threads cannot change it mid-assert.
+#pragma warning disable S2365
     public IReadOnlyList<RecordedRequest> Calls
     {
         get
@@ -30,6 +32,7 @@ public sealed class FakeHttpHandler : HttpMessageHandler
                 return [.. _calls];
         }
     }
+#pragma warning restore S2365
 
     public void Add(HttpMethod method, string path, Func<HttpRequestMessage, HttpResponseMessage> respond)
     {

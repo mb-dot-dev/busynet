@@ -18,6 +18,8 @@ public sealed class FakeDisplay<TView> : IDisplay<TView>
 
     public Func<TView, Task>? OnDraw { get; set; }
 
+    // Tests read a snapshot copied under the lock, so draws on other threads cannot change it mid-assert.
+#pragma warning disable S2365
     public IReadOnlyList<object> Calls
     {
         get
@@ -30,6 +32,7 @@ public sealed class FakeDisplay<TView> : IDisplay<TView>
     }
 
     public IReadOnlyList<TView> Draws => [.. Calls.OfType<TView>()];
+#pragma warning restore S2365
 
     /// <summary>Makes the next <paramref name="count"/> draws throw <paramref name="exception"/>.</summary>
     public void FailNextDraws(int count, Exception exception)
