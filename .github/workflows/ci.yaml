@@ -28,10 +28,10 @@ jobs:
         with:
           global-json-file: global.json
           cache: true
-          cache-dependency-path: "**/packages.lock.json"
+          cache-dependency-path: "Directory.Packages.props"
 
       - name: Restore
-        run: dotnet restore --locked-mode
+        run: dotnet restore
 
       - name: Build
         run: dotnet build -c Release --no-restore -warnaserror
@@ -63,7 +63,7 @@ jobs:
       - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ~/.nuget/packages
-          key: nuget-${{ runner.os }}-${{ hashFiles('**/packages.lock.json') }}
+          key: nuget-${{ runner.os }}-${{ hashFiles('Directory.Packages.props') }}
           restore-keys: nuget-${{ runner.os }}-
 
       - name: Begin analysis
@@ -78,7 +78,7 @@ jobs:
           /d:sonar.qualitygate.wait=true
 
       - name: Restore
-        run: dotnet restore --locked-mode
+        run: dotnet restore
 
       - name: Build
         run: dotnet build -c Release --no-restore -warnaserror
@@ -112,7 +112,7 @@ jobs:
         with:
           global-json-file: global.json
           cache: true
-          cache-dependency-path: "**/packages.lock.json"
+          cache-dependency-path: "Directory.Packages.props"
 
       - name: Pack
         run: dotnet pack src/Busynet.Cli -c Release -o ./nupkg -p:Version="$VERSION"
@@ -149,7 +149,7 @@ jobs:
         with:
           global-json-file: global.json
           cache: true
-          cache-dependency-path: "**/packages.lock.json"
+          cache-dependency-path: "Directory.Packages.props"
 
       - name: Publish (native AOT)
         run: dotnet publish src/Busynet.Cli -c Release -p:PublishAot=true -o ./aot
